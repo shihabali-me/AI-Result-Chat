@@ -1,8 +1,8 @@
 import type { IncomingMessage, ServerResponse } from "node:http"
 
-import { loadSheet } from "../lib/sheet"
-import { ask } from "../lib/gemini"
-import { logToSheet } from "../lib/log"
+import { loadSheet } from "../lib/sheet.js"
+import { ask } from "../lib/gemini.js"
+import { logToSheet } from "../lib/log.js"
 
 /**
  * /api/chat — the single serverless endpoint for the app.

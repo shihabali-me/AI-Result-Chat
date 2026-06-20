@@ -1,4 +1,4 @@
-import type { Row, SubjectCode } from "./types"
+import type { Row, SubjectCode } from "./types.js"
 
 const MAX_CANDIDATES = 5
 

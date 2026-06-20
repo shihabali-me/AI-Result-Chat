@@ -1,4 +1,4 @@
-import { SUBJECT_CODES, type SubjectCode } from "./types"
+import { SUBJECT_CODES, type SubjectCode } from "./types.js"
 
 /** Subject code → human title (single source of truth, per the spec). */
 export const SUBJECTS: Record<SubjectCode, string> = {

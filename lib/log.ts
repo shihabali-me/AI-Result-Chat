@@ -1,4 +1,4 @@
-import { createSheetsClient, requireEnv } from "./googleAuth"
+import { createSheetsClient, requireEnv } from "./googleAuth.js"
 
 const LOG_RANGE = "Logs!A:E"
 const SHEETS_WRITE_SCOPE = "https://www.googleapis.com/auth/spreadsheets"

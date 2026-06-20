@@ -1,6 +1,6 @@
-import { SUBJECT_CODES, type Mark, type Row, type SubjectCode } from "./types"
-import { normalizeName } from "./lookup"
-import { createSheetsClient, requireEnv } from "./googleAuth"
+import { SUBJECT_CODES, type Mark, type Row, type SubjectCode } from "./types.js"
+import { normalizeName } from "./lookup.js"
+import { createSheetsClient, requireEnv } from "./googleAuth.js"
 
 interface SheetCache {
   rows: Row[]

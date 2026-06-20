@@ -1,6 +1,6 @@
-import { SUBJECT_CODES, type Mark, type Row, type SubjectCode } from "./types"
-import { SUBJECTS } from "./subjects"
-import { classStats, findByNameOrReg, topInSubject } from "./lookup"
+import { SUBJECT_CODES, type Mark, type Row, type SubjectCode } from "./types.js"
+import { SUBJECTS } from "./subjects.js"
+import { classStats, findByNameOrReg, topInSubject } from "./lookup.js"
 
 /**
  * Gemini integration: understands the question and phrases the answer, while
